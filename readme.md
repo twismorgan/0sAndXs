@@ -1,5 +1,9 @@
-# os and Xs
+# Os and Xs
 Little python verion of the classic game
+
+```
+python -m osandxs
+```
 
 ```
 Play against the computer? [y or other] y
