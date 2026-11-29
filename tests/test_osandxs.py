@@ -1,6 +1,6 @@
 import unittest
 
-from osandxs.__main__ import next_move, won
+from osandxs import next_move, won
 
 
 class TestOxAndXs(unittest.TestCase):
